@@ -39,7 +39,7 @@
     "dotenv": "^16.4.0",
     "express": "^5.2.1",
     "simli-client": "latest",
-    "ws": "^8.19.0"
+    "ws": "^8.23.0"
   },
   "optionalDependencies": {
     "@elgato-stream-deck/node": "^7.5.2",
