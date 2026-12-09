@@ -9,7 +9,7 @@
     "claim-treasury": "ts-node onboard.ts claim-treasury"
   },
   "dependencies": {
-    "viem": "^2.45.1",
+    "viem": "^2.58.10",
     "typescript": "^5.0.0",
     "ts-node": "^10.9.0"
   }
