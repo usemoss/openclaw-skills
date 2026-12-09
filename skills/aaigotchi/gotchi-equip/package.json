@@ -16,6 +16,6 @@
   "author": "aaigotchi",
   "license": "MIT",
   "dependencies": {
-    "viem": "^2.21.54"
+    "viem": "^2.58.10"
   }
 }
