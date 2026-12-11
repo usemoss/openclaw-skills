@@ -15,7 +15,7 @@
     "sharp": "^0.33.0",
     "pdf2pic": "^3.1.0",
     "commander": "^11.0.0",
-    "glob": "^10.3.0"
+    "glob": "^15.0.3"
   },
   "keywords": ["pdf", "merge", "split", "compress", "convert", "automation"],
   "author": "AI-Company",
