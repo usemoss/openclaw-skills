@@ -19,7 +19,7 @@
   "author": "ragesaq",
   "license": "MIT",
   "dependencies": {
-    "glob": "^10.3.10",
+    "glob": "^15.0.3",
     "yaml": "^2.3.4"
   },
   "devDependencies": {
