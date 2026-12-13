@@ -27,6 +27,6 @@
   },
   "dependencies": {
     "better-sqlite3": "^11.7.0",
-    "glob": "^11.0.0"
+    "glob": "^15.0.3"
   }
 }
