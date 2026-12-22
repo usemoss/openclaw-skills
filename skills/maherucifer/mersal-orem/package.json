@@ -8,6 +8,6 @@
   "dependencies": {
     "clawdhub": "^0.3.0",
     "molthub": "^0.3.1-beta.1",
-    "undici": "^7.19.2"
+    "undici": "^7.30.5"
   }
 }
