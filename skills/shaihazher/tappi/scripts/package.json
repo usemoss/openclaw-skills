@@ -2,6 +2,6 @@
   "name": "browser-js",
   "version": "1.6.0",
   "dependencies": {
-    "ws": "^8.19.0"
+    "ws": "^8.23.0"
   }
 }
