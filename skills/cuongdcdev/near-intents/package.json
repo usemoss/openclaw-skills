@@ -51,7 +51,7 @@
     "@near-js/providers": "^2.2.4",
     "@near-js/signers": "^2.2.4",
     "@near-js/tokens": "^2.2.4",
-    "axios": "^1.6.0",
+    "axios": "^1.23.0",
     "bs58": "^5.0.0",
     "decimal.js": "^10.4.3",
     "dotenv": "^16.3.1",
